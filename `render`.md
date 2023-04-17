@@ -1,1 +1,0 @@
-O Método `render` é o que faz o sistema ser visível ao usuário.
