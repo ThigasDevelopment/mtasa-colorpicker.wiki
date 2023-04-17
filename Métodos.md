@@ -1,1 +1,1 @@
-Welcome to the mtasa-colorpicker wiki!
+Aqui iremos ver com funciona os `metódos` do sistema e como utilizá-los.
